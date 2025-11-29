@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="pie.css" />
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    
+    <!--Menu-->
+
+    <nav class="topheader">
+      <a href="" class="logo">
+        <img width="150" src="bleh.jpg" alt="" />
+      </a>
+      <!-- BOTÓN HAMBURGUESA -->
+
+   <button class="menu-toggle" aria-label="Abrir menú">
+
+    &#9776;
+
+    <!-- Ícono de hamburguesa -->
+
+   </button>
+      <ul class="Menu-Horizontal">
+        <li><a href="">Banca Virtual</a></li>
+        <li>
+          <a href="">Productos</a>
+
+          <ul class="Menu-Vertical">
+            <li><a href="">Cuentas Depositos</a></li>
+            <li><a href="">Prestamos Creditos</a></li>
+            <li><a href="">Tarjetas</a></li>
+            <li><a href="">Servicios Adicionales</a></li>
+          </ul>
+        </li>
+
+        <li><a href="">Promociones</a></li>
+        <li><a href="">Contactanos</a></li>
+        <li><a href="">Ayuda</a></li>
+      </ul>
+    </nav>
+
+    <!--Seccion Banca-->
+
+    <section class="seccion-banca">
+      <div class="div-gral-banca">
+        <div class="div-banca-texto">
+          <h2>Seccion Banca</h2>
+
+          <p>
+            Usagi (うさぎ) es uno de los personajes principales del manga y
+            anime Chiikawa . En el universo de Chiikawa, es mejor amigo/a de
+            Chiikawa y Hachiware , y se le conoce por su personalidad enérgica y
+            sus divertidas travesuras cuando están juntos.
+          </p>
+
+          <p>
+            Ahora, Usagi ha dado un giro inesperado en su carrera y se ha
+            convertido en todo un banquero profesional. Con su energía imparable
+            y su sonrisa traviesa, atiende a los clientes mientras salta por el
+            mostrador y celebra cada depósito con un “¡Yattaaa!”. A veces
+            confunde las monedas con dulces y entrega recibos llenos de
+            dibujitos, pero nadie puede enojarse con él —porque, al final, ¡su
+            entusiasmo hace que ahorrar sea mucho más divertido!
+          </p>
+        </div>
+
+        <div class="div-banca-img">
+          <img src="usagi.jfif" />
+        </div>
+      </div>
+    </section>
+
+    <!--Seccion Promociones-->
+
+    <section class="seccion-promo">
+      <div class="div-gral-promo">
+        <div class="div-promo-texto">
+          <h2>Seccion Promociones</h2>
+
+          <p>Descubre cómo Usagi te ayuda a ahorrar saltando de alegría</p>
+        </div>
+
+        <div class="div-promo-video"></div>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/xt4TSJGkGts?si=6jBoPanUzEYOob3C"
+          allowfullscreen
+        >
+        </iframe>
+      </div>
+    </section>
+
+    <!--Seccion Ayuda-->
+
+    <section class="Ayuda-general">
+      <div class="div-ayuda-formulario">
+        <h2>Formulario</h2>
+        <p>
+          En este formulario se va a recopilar la información sobre su duda o
+          queja. Sientase libre de escribirnos
+        </p>
+        <p>Por favor, complete todos los campos</p>
+        <form class="Formulario">
+          <div class="Campo">
+            <label for="Nombre">Nombre: </label>
+            <input
+              type="text"
+              id="tb-nombre"
+              name="tb-nombre"
+              placeholder="Ingrese su nombre"
+            />
+            <label for="Apellido">Apellido: </label>
+            <input
+              type="text"
+              id="tb-apellido"
+              name="tb-apellido"
+              placeholder="Ingrese su apellido"
+            />
+            <label for="Direccion">Direccion: </label>
+            <input
+              type="text"
+              id="tb-direc"
+              name="tb-direc"
+              placeholder="Ingrese su direccion"
+            />
+          </div>
+
+          <!-- Lista Desplegable-->
+          <div class="campo">
+            <label for="Nombre">Pais: </label>
+            <select id="pais" name="pais">
+              <option value="Peru">Peru</option>
+              <option value="Argentina">Argentina</option>
+              <option value="Colombia">Colombia</option>
+            </select>
+          </div>
+
+          <!-- Check box-->
+          <div class="campo">
+            <label>Motivo de la consulta: </label>
+            <ul class="Lista-checkbox">
+              <li>
+                <label
+                  ><input type="checkbox" name="motivos" value="a" />Problema
+                  con el registro</label
+                >
+              </li>
+              <li>
+                <label
+                  ><input type="checkbox" name="motivos" value="b" />Problema
+                  con un Proyecto</label
+                >
+              </li>
+              <li>
+                <label
+                  ><input type="checkbox" name="motivos" value="c" />Problema
+                  con el inicio de sesion</label
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Radio-->
+
+          <div class="campo">
+            <label>Sexo:</label>
+            <ul class="Lista-radio">
+              <li>
+                <p><input type="radio" name="motivos" value="a" />Masculino</p>
+              </li>
+              <li>
+                <p><input type="radio" name="motivos" value="b" />Femenino</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="Button">
+            <!-- Boton -->
+
+            <button type="Submit">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- PIE DE PAGINA -->
+
+    <section id="footer">
+      <footer class="footer">
+        <div class="footer-container">
+          <!-- Logo y nombre de sitio -->
+          <div class="footer-brand">
+            <img src="bleh.jpg" alt="Logo" class="footer-logo" />
+            <p>Chiikawa</p>
+            <small>© 2025 Todos los derechos reservados</small>
+          </div>
+
+          <!-- Enlaces legales -->
+          <div class="footer-links">
+            <h4>Legal</h4>
+            <a href="documentos/obtenerDocumento.pdf">Política de Privacidad</a>
+            <!-- Dentro de href llama a un documento pdf con la poltica-->
+            <a href="documentos/obtenerDocumento.pdf">Términos y Condiciones</a>
+            <!-- Dentro de href llama a un documento pdf con los terminos y condiciones-->
+            <a href="documentos/obtenerDocumento.pdf">Protección de Datos</a>
+          </div>
+
+          <!-- Redes sociales con íconos personalizados -->
+          <div class="footer-social">
+            <h4>Síguenos</h4>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145802.png"
+                alt="Facebook"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145812.png"
+                alt="Instagram"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145807.png"
+                alt="LinkedIn"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145806.png"
+                alt="Twitter"
+                class="social-icon"
+            /></a>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </body>
+</html>
